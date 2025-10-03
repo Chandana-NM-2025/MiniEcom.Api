@@ -1,0 +1,6 @@
+@MiniEcom.Api_HostAddress = http://localhost:5265
+
+GET {{MiniEcom.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
